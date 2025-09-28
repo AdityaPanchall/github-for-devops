@@ -1,0 +1,7 @@
+clear 
+git add
+git status 
+git commit 
+rm 
+ls
+git restore 
