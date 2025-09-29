@@ -5,3 +5,7 @@ git commit
 rm 
 ls
 git restore 
+git remote add origin https://github.com/AdityaPanchall/github-for-devops
+git remote -v
+git push origin master 
+git remote set-url origin
